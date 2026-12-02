@@ -18,7 +18,7 @@ AgriSpan KE. market intelligence tool help Kenyan SMEs track & anticipate fresh 
 **How it works**
 
 - The vendor inputs the crops they trade e.g Tomatoes or Onions and their selling price
-- Morning Alerts (AgriSpan automatically checks overnight prices e.g from KAMIS and sends an alert message on pricing and alternative options)
+- Morning Alerts (AgriSpan automatically checks overnight prices & sends an alert message on pricing and alternative options)
 - With this alert the vendor makes a data informed decision on sourcing & pricing.
 
 ### Proposed Application Functionalities
@@ -28,7 +28,6 @@ AgriSpan KE. market intelligence tool help Kenyan SMEs track & anticipate fresh 
 - Alerts Generator (Formats daily shock status & shares the alerts to respective field teams)
 ### Data Requirements & Sources
 - Web scraping (Kenya Agricultural Market Information System KAMIS)
-- APIs (Shamba Records & KMD)
 - Vendors input (Streamlit)
 
 ### Proposed Technology Stack
